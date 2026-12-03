@@ -1,282 +1,226 @@
-
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-<style>
-
-a:link {
-  color: #22177A;
-}
-
-/* visited link */
-a:visited {
-  color: #22177A;
-}
-
-/* mouse over link */
-a:hover {
-  color: #22177A;
-}
-
-/* selected link */
-a:active {
-  color: #22177A;
-}
-/**/
-aside {
-  width: 30%;
-  padding-left: 15px;
-  margin-left: 15px;
-  float: right;
-  /*font-family: Garamond, serif;*/
-  background-color: lightgray;
-}
-body
-{
-    font-size: calc(15px + 0.390625vw);
-    padding: 0px 0px;
-    margin: 0;
-    background: #605EA1 ;
-    color: #E6E9AF ;
-}
-
-#header{
-background: #ffffff;
-display: flex;
-direction: col;
-justify-content: center;
-}
-
-#floatheader {
-  position: sticky;
-  width: 100%;
-  top: 0;
-  margin: 0;
-  padding: 0px 0px;
-  background: #E6E9AF;
-  color: #22177A;
-  display: flex;
-  flex-direction: row;
-  justify-content: space-around;
-  align-items: center;
-  z-index: 1000; /* Optional: Ensure it appears above other content */
-}
-
-#profilepic{
-//border-radius: 50% !important;
-width: 400px;
-}
-
-.flex-column {
-	flex-direction: column !important;
-}
-
-.d-flex {
-	display: flex !important;
-}
-
-#externallinks{
-  display: flex;
-  flex-direction: row;
-  gap: 20px;
-}
-
-#nav{
-text-align: center;
-//padding-top: 30px;
-}
-
-#profile_text{
-padding-right: 30px;
-}
-
-
-/* body and content */
-#main-container {
-    /*max-width: 1000px;
-    margin-left:auto;
-    margin-right:auto;
-    padding:50px;*/
-  display: flex;
-  flex-direction: column;
-}
-
-.textbox {
-max-width: 70ch;
-}
-
-.block {
-    /*max-width: 1000px;
-    margin-left:auto;
-    margin-right:auto;*/
-    padding:200px;
-}
-
-.blockcolor_a {  
-  color: #605EA1;
-  background-color: #E6E9AF;}
-.blockcolor_b {
-  color: #E6E9AF;
-  background-color: #605EA1;}
-
-#publist{
-  display: flex;
-  flex-direction: column;
-  gap: 10px;
-}
-
-#section_about{
-  color: #E6E9AF;
-  background-color: #605EA1;
-  display: flex;
-  flex-direction: row;
-  justify-content: right;
-  gap: 80px;
-}
-
-#section_videos{
-
-}
-
-.pub{
-text-size:medium;
-}
-
-  .videocontainer {
-  position: relative;
-  width: 90%;
-  overflow: hidden;
-  padding-top: 56.25%; /* 16:9 Aspect Ratio */
-}
-
-.videoiframe {
-  position: absolute;
-  top: 0;
-  left: 0;
-  bottom: 0;
-  right: 0;
-  width: 90%;
-  height: 90%;
-  border: none;
-}
-/* 
-#22177A
-#605EA1
-#8EA3A6
-#E6E9AF 
-*/
-</style>
-
-<title>Manuel Baum | Robotics Researcher | Machine Learning & Manipulation</title>
-<meta name="description" content="Dr. Manuel Baum, robotics researcher specializing in machine learning and robotic manipulation. Discover research, projects, and publications.">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Manuel Baum | Robotics Researcher | Machine Learning &amp; Manipulation</title>
+<meta name="description" content="Dr. Manuel Baum, robotics researcher and Senior Robotics Software Engineer specializing in machine learning, computer vision and robotic manipulation.">
 <meta name="keywords" content="Manuel Baum, robotics researcher, PhD, machine learning, robotic manipulation, computer vision, AI">
-
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caprasimo&family=Figtree:wght@400;500;600;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:#f5ead8;--surface:#ebddc5;--text:#201e1d;--soft:#474238;--muted:#645c50;--link:#8c491a;--link-h:#643312;--btn:#b2622d;--btn-h:#8c491a;--btn-t:#fff8f0;--sage-bg:#e1eecc;--sage-t:#3d472b;--tag-bg:#ffe1d0;--tag-t:#643312;--line:rgba(32,30,29,.12);--hover:rgba(32,30,29,.07);--border:rgba(32,30,29,.2);--head:rgba(245,234,216,.88)}
+@media (prefers-color-scheme:dark){:root{--bg:#1d1915;--surface:#2a241e;--text:#f1e6d4;--soft:#dcd3c4;--muted:#c0b6a5;--link:#f6a06b;--link-h:#ffc6a5;--btn:#d67f48;--btn-h:#f6a06b;--btn-t:#1d1915;--sage-bg:#2c3420;--sage-t:#ccdbb2;--tag-bg:#402310;--tag-t:#ffc6a5;--line:rgba(241,230,212,.12);--hover:rgba(241,230,212,.09);--border:rgba(241,230,212,.22);--head:rgba(29,25,21,.88)}}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font:17px/1.6 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:Caprasimo,serif;font-weight:400;line-height:1.1;margin:0}
+a{color:var(--link);text-underline-offset:3px}
+a:hover{color:var(--link-h)}
+:focus-visible{outline:2px solid #c67139;outline-offset:2px}
+img{display:block;max-width:100%}
+.wrap{max-width:1120px;margin:0 auto;padding:0 clamp(20px,5vw,56px)}
+header{position:sticky;top:0;z-index:10;background:var(--head);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+header .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 24px;padding-top:14px;padding-bottom:14px}
+.brand{font-family:Caprasimo,serif;font-size:22px;color:inherit;text-decoration:none}
+nav{display:flex;flex-wrap:wrap;gap:4px;margin:0 -12px}
+nav a{padding:6px 12px;border-radius:999px;color:inherit;text-decoration:none;font-size:15px;font-weight:500}
+nav a:hover{background:var(--hover);color:inherit}
+section,footer{scroll-margin-top:72px}
+.hero{display:flex;flex-wrap:wrap-reverse;align-items:center;gap:40px 64px;padding:clamp(40px,8vw,104px) 0 clamp(48px,8vw,96px)}
+.hero-text{flex:1 1 420px;min-width:0}
+.kicker{display:inline-flex;padding:4px 14px;border-radius:999px;background:var(--sage-bg);color:var(--sage-t);font-size:14px;font-weight:600;margin-bottom:20px}
+.hero h1{font-size:clamp(42px,7.2vw,84px);line-height:1.02;letter-spacing:-.02em;margin-bottom:24px;text-wrap:balance}
+.lead{font-size:clamp(18px,2vw,21px);max-width:34ch;margin:0 0 32px;color:var(--soft);text-wrap:pretty}
+.actions{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:999px;border:1.5px solid var(--border);color:inherit;text-decoration:none;font-weight:600}
+.btn:hover{background:var(--hover);color:inherit}
+.btn-primary{background:var(--btn);border-color:transparent;color:var(--btn-t);padding:0 22px}
+.btn-primary:hover{background:var(--btn-h);color:var(--btn-t)}
+.portrait{flex:0 1 360px;max-width:360px;width:100%}
+.portrait img{width:100%;height:auto;aspect-ratio:1;object-fit:cover;border-radius:50%;filter:saturate(.75) contrast(.92) brightness(1.04)}
+.block{padding:clamp(40px,6vw,72px) 0}
+.block h2{font-size:clamp(30px,4vw,40px);margin-bottom:28px}
+.about{display:flex;flex-wrap:wrap;gap:32px 64px}
+.about h2{flex:1 1 220px;margin:0}
+.about-text{flex:999 1 480px;max-width:64ch;min-width:0}
+.about-text p{margin:0 0 18px;text-wrap:pretty}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:28px}
+.tags span{padding:5px 14px;border-radius:999px;background:var(--tag-bg);color:var(--tag-t);font-size:14px;font-weight:600}
+.videos{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:24px}
+.video{aspect-ratio:16/9;border-radius:28px;overflow:hidden;background:var(--surface)}
+.video iframe{width:100%;height:100%;border:0;display:block}
+.pub{display:grid;grid-template-columns:clamp(56px,9vw,120px) minmax(0,1fr);gap:16px;padding:18px 0;border-top:1px solid var(--line)}
+.pub .year{font-family:Caprasimo,serif;font-size:20px;color:var(--link);line-height:1.3}
+.pub .title{font-weight:600;line-height:1.4;margin-bottom:4px;text-wrap:pretty}
+.pub .meta{font-size:15px;color:var(--muted);max-width:72ch}
+.pub .meta strong{color:var(--text)}
+.pub .venue{font-style:italic}
+.contact{padding:clamp(24px,4vw,48px) 0 40px}
+.contact-card{border-radius:36px;background:var(--surface);padding:clamp(28px,6vw,64px);display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:24px}
+.contact-card h2{font-size:clamp(30px,5vw,52px);line-height:1.05;margin-bottom:12px}
+.contact-card .mail{font-size:clamp(18px,2.4vw,24px);font-weight:600;overflow-wrap:anywhere}
+.contact-links{display:flex;flex-wrap:wrap;gap:20px;font-size:15px}
+.copy{font-size:14px;color:var(--muted);margin:20px 4px 0}
+</style>
 </head>
 <body>
 
-<header id="floatheader">
-
-<div>
-  <h1 style="padding-horizontal: 40px;">Manuel Baum, PhD</h1>
-</div>
-
-<div id="nav">
-<a href="#section_about">About</a> | <a href="#section_videos">Videos</a> | <a href="#section_publications">Publications</a> | <a href="#section_contact">Contact</a> 
-</div>
-
-  <div id="externallinks">
-                <div class="cellContainer">
-                    <a href="https://github.com/manuelbaum" title="Me on Github"><img src="images/github-mark.png" height="50px"/></a>
-                </div>
-                <div class="cellContainer">
-                    <a href="https://www.linkedin.com/in/manuelbaum/" title="Me at Linkedin"><img src="images/linkedin.svg" height="50px"/></a>
-                </div>
-            </div>
-  
+<header>
+  <div class="wrap">
+    <a class="brand" href="#top">Manuel Baum</a>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#videos">Videos</a>
+      <a href="#publications">Publications</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
 </header>
 
+<main id="top" class="wrap">
 
-<div id="main-container">
+  <section class="hero">
+    <div class="hero-text">
+      <div class="kicker">Senior Robotics Software Engineer · Organifarms</div>
+      <h1>I'm a robotics researcher.</h1>
+      <p class="lead">I teach robots to handle the physical world — opening drawers, grasping objects, and staying robust when people get in the way.</p>
+      <div class="actions">
+        <a class="btn btn-primary" href="mailto:manuelbaum@posteo.de">Get in touch</a>
+        <a class="btn" href="https://github.com/manuelbaum">GitHub ↗</a>
+        <a class="btn" href="https://www.linkedin.com/in/manuelbaum/">LinkedIn ↗</a>
+      </div>
+    </div>
+    <div class="portrait">
+      <img src="images/profilepicture.jpg" alt="Portrait of Manuel Baum" width="400" height="400">
+    </div>
+  </section>
 
+  <section id="about" class="block about">
+    <h2>About</h2>
+    <div class="about-text">
+      <p>Currently I work as <strong>Senior Robotics Software Engineer at Organifarms GmbH</strong>, where I lead the computer vision team.</p>
+      <p>I obtained my PhD in robotics at TU Berlin, where my research concentrated on robotic manipulation. I program robots to perform mechanical tasks like opening drawers and grasping objects out of them. I'm interested not only in how robots can learn such behaviors, but in how they can do so robustly — for example when humans interfere with the task.</p>
+      <p>My work draws on machine learning, computer vision and control theory. It's always interesting how methods from these fields can be adapted and integrated into robotic behavior — computer vision, for instance, benefits from the fact that robots can move their camera and push obstacles out of the way to remove occlusions.</p>
+      <div class="tags">
+        <span>Robotic manipulation</span>
+        <span>Machine learning</span>
+        <span>Computer vision</span>
+        <span>Control</span>
+      </div>
+    </div>
+  </section>
 
-<div class="d-flex flex-column">
+  <section id="videos" class="block">
+    <h2>Videos</h2>
+    <div class="videos">
+      <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/8K6IOKOb-Vs" title="Research video 1" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe></div>
+      <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/WSnPnpHLpdI" title="Research video 2" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe></div>
+    </div>
+  </section>
 
-<section id="section_about" class="block blockcolor_b">
-
-<div>
-<img id="profilepic" src="images/profilepicture.jpg"/>
-</div>
-
-<div class="textbox">
-<h1>I'm a robotics researcher.</h1>
-<p>I obtained my PhD in robotics at TU Berlin where my research concentrated on robotic manipulation. In my research I program robots to perform mechanical tasks like opening drawers and grasping objects out of them. I am not only interested in how to let robots learn such behaviors, but also how to let them do so robustly -- e.g. when humans interfere with the task.</p>
-
-<p>In my robotics research I have used lots of different techniques from machine learning, computer vision, and control theory. It's always interesting how methods from these fields can be adapted and integrated into robotic behavior. For example, methods from computer vision can benefit from the fact that robots can move their camera and remove occlusions by pushing obstacles out of the way.</p>
-
-<!--<p>Because robotic behavior is often not as robust as that of animals, I believe it is useful to understand how animals can solve similar mechanical problems. Thus, in collaboration with behavioral biologists I have also conducted research that spans the fields of robotics and biology. In this work we have investigated how Goffin's cockatoos can solve complex mechanical puzzles, so called lockboxes.</p>-->
-</div>
-
-</section>
-
-
-
-<section id="section_videos" class="block blockcolor_a">
-
-
-
-        <h1>Videos</h1>
-        <div style="display: flex; flex-direction: row; padding: 10px; gap: 20px">
+  <section id="publications" class="block">
+    <h2>Publications</h2>
+    <div>
+      <article class="pub">
+        <div class="year">2023</div>
         <div>
-<iframe width="560" height="315" src="https://www.youtube.com/embed/8K6IOKOb-Vs?si=HwVlmTWjGxFVaUgr" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          <div class="title">Combining Motion and Appearance for Robust Probabilistic Object Segmentation in Real Time</div>
+          <div class="meta">V. Mengers, A. Battaje, <strong>M. Baum</strong>, O. Brock</div>
+          <div class="meta venue">IEEE International Conference on Robotics and Automation (ICRA), 2023</div>
         </div>
+      </article>
+      <article class="pub">
+        <div class="year"></div>
         <div>
-        <iframe width="560" height="315" src="https://www.youtube.com/embed/WSnPnpHLpdI?si=SW-UXipSWAHYgP_B" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-        <div>
+          <div class="title">Estimating the Motion of Drawers From Sound</div>
+          <div class="meta"><strong>M. Baum</strong>, A. Froessl, A. Battaje, O. Brock</div>
+          <div class="meta venue">IEEE International Conference on Robotics and Automation (ICRA), 2023</div>
         </div>
-    </section>
+      </article>
+      <article class="pub">
+        <div class="year"></div>
+        <div>
+          <div class="title">Augmentation Enables One-Shot Generalization in Learning from Demonstration for Contact-Rich Manipulation</div>
+          <div class="meta">X. Li, <strong>M. Baum</strong>, O. Brock</div>
+          <div class="meta venue">IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS), 2023</div>
+        </div>
+      </article>
+      <article class="pub">
+        <div class="year">2022</div>
+        <div>
+          <div class="title">Yoking-Based Identification of Learning Behavior in Artificial and Biological Agents</div>
+          <div class="meta"><strong>M. Baum</strong>, L. Schattenhofer, T. Rössler, A. Osuna-Mascaró, A. Auersperg, A. Kacelnik, O. Brock</div>
+          <div class="meta venue">International Conference on Simulation of Adaptive Behavior (SAB), 2022</div>
+        </div>
+      </article>
+      <article class="pub">
+        <div class="year"></div>
+        <div>
+          <div class="title">“The World Is Its Own Best Model”: Robust Real-World Manipulation Through Online Behavior Selection</div>
+          <div class="meta"><strong>M. Baum</strong>, O. Brock</div>
+          <div class="meta venue">IEEE International Conference on Robotics and Automation (ICRA), 2022</div>
+        </div>
+      </article>
+      <article class="pub">
+        <div class="year">2017</div>
+        <div>
+          <div class="title">Opening a Lockbox Through Physical Exploration</div>
+          <div class="meta"><strong>M. Baum</strong>, M. Bernstein, R. Martín-Martín, S. Höfer, J. Kulick, M. Toussaint, A. Kacelnik, O. Brock</div>
+          <div class="meta venue">IEEE-RAS International Conference on Humanoid Robots (Humanoids), 2017</div>
+        </div>
+      </article>
+      <article class="pub">
+        <div class="year"></div>
+        <div>
+          <div class="title">Achieving Robustness by Optimizing Failure Behavior</div>
+          <div class="meta"><strong>M. Baum</strong>, O. Brock</div>
+          <div class="meta venue">IEEE International Conference on Robotics and Automation (ICRA), 2017</div>
+        </div>
+      </article>
+      <article class="pub">
+        <div class="year">2015</div>
+        <div>
+          <div class="title">Population Based Mean of Multiple Computations Networks: A Building Block for Kinematic Models</div>
+          <div class="meta"><strong>M. Baum</strong>, M. Meier, M. Schilling</div>
+          <div class="meta venue">International Joint Conference on Neural Networks (IJCNN), 2015</div>
+        </div>
+      </article>
+      <article class="pub">
+        <div class="year">2014</div>
+        <div>
+          <div class="title">Modeling Kinematics of a Redundant Manipulator Using Population Coding and the MMC Principle</div>
+          <div class="meta"><strong>M. Baum</strong></div>
+          <div class="meta venue">Master's thesis, Bielefeld University, 2014</div>
+        </div>
+      </article>
+      <article class="pub">
+        <div class="year">2011</div>
+        <div>
+          <div class="title">Using Spin Images for 3D Object Classification</div>
+          <div class="meta"><strong>M. Baum</strong></div>
+          <div class="meta venue">Bachelor's thesis, Bielefeld University, 2011</div>
+        </div>
+      </article>
+    </div>
+  </section>
 
-<section id="section_publications" class="block blockcolor_b">
-<h1>Publications</h1>
+  <footer id="contact" class="contact">
+    <div class="contact-card">
+      <div>
+        <h2>Let's talk robots.</h2>
+        <a class="mail" href="mailto:manuelbaum@posteo.de">manuelbaum@posteo.de</a>
+      </div>
+      <div class="contact-links">
+        <a href="https://github.com/manuelbaum">GitHub</a>
+        <a href="https://www.linkedin.com/in/manuelbaum/">LinkedIn</a>
+        <a href="impressum.html">Impressum</a>
+      </div>
+    </div>
+    <p class="copy">© Manuel Baum</p>
+  </footer>
 
-<div id="publist">
-
-<div class="pub"><b><u>Baum, Manuel</u></b>, Matthew Bernstein, Roberto Martin-Martin, Sebastian H&ouml;fer, Johannes Kulick, Marc Toussaint, Alex Kacelnik, and Oliver Brock. "Opening a lockbox through physical exploration." In 2017 IEEE-RAS 17th International Conference on Humanoid Robotics (Humanoids), pp. 461-467. IEEE, 2017.</div>
-
-<div class="pub">Mengers, Vito, Aravind Battaje, <b><u>Manuel Baum</u></b>, and Oliver Brock. "Combining Motion and Appearance for Robust Probabilistic Object Segmentation in Real Time." In 2023 IEEE International Conference on Robotics and Automation (ICRA), pp. 683-689. IEEE, 2023.</div>
-
-<div class="pub"><b><u>Baum, Manuel</u></b>, Amelie Froessl, Aravind Battaje, and Oliver Brock. "Estimating the Motion of Drawers From Sound." In 2023 IEEE International Conference on Robotics and Automation (ICRA), pp. 697-703. IEEE, 2023.</div>
-
-<div class="pub">Li, Xing, <b><u>Manuel Baum</u></b>, and Oliver Brock. "Augmentation Enables One-Shot Generalization in Learning from Demonstration for Contact-Rich Manipulation." In 2023 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS), pp. 3656-3663. IEEE, 2023.</div>
-
-<div class="pub"><b><u>Baum, Manuel</u></b>, Lukas Schattenhofer, Theresa R&ouml;ssler, Antonio Osuna-Mascaró, Alice Auersperg, Alex Kacelnik, and Oliver Brock. "Yoking-Based Identification of Learning Behavior in Artificial and Biological Agents." In International Conference on Simulation of Adaptive Behavior, pp. 67-78. Cham: Springer International Publishing, 2022.</div>
-
-<div class="pub"><b><u>Baum, Manuel</u></b>, and Oliver Brock. "“The World Is Its Own Best Model”: Robust Real-World Manipulation Through Online Behavior Selection." In 2022 International Conference on Robotics and Automation (ICRA), pp. 1499-1505. IEEE, 2022.</div>
-
-<div class="pub"><b><u>Baum, Manuel</u></b>, Matthew Bernstein, Roberto Martin-Martin, Sebastian H&ouml;fer, Johannes Kulick, Marc Toussaint, Alex Kacelnik, and Oliver Brock. "Opening a lockbox through physical exploration." In 2017 IEEE-RAS 17th International Conference on Humanoid Robotics (Humanoids), pp. 461-467. IEEE, 2017.</div>
-
-<div class="pub"><b><u>Baum, Manuel</u></b>, and Oliver Brock. "Achieving robustness by optimizing failure behavior." In 2017 IEEE International Conference on Robotics and Automation (ICRA), pp. 5806-5811. IEEE, 2017.</div>
-
-<div class="pub"><b><u>Baum, Manuel</u></b>, Martin Meier, and Malte Schilling. "Population based mean of multiple computations networks: A building block for kinematic models." In 2015 International Joint Conference on Neural Networks (IJCNN), pp. 1-8. IEEE, 2015.</div>
-
-<div class="pub"><b><u>Baum, Manuel</u></b>  "Modeling kinematics of a redundant manipulator using population coding and the MMC principle" Master Thesis, Faculty of Technology, Bielefeld University (2014).</div>
-
-<div class="pub"><b><u>Baum, Manuel</u></b> "Using spinImages for 3D object classification." Bachelor Thesis, Faculty of Technology, Bielefeld University (2011).
-
-</div>
-
-</section> 
-
-
-
-</div>
-
- <footer id="section_contact"  class="block blockcolor_a">
- <h2> Contact: </h2>
-  <p>Author: Manuel Baum</p>
-  <p>manuelbaum@<!-- sdfjsdhfkjypcs -->posteo.de</p>
-  <a href="impressum.html">Impressum</a></p>
-</footer> 
-
-</div>
+</main>
 </body>
 </html>
